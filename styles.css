@@ -1,0 +1,90 @@
+/* Fonts */
+/* Not sure how to fix the font being in italic.*/
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    background-color: white;
+    color: #333;
+}
+
+h1, h2, h3 {
+    font-family: 'Bangers', cursive;
+}
+
+/* Header*/
+header {
+    background-color: #e52521; /* Mario red */
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Layout*/
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+@media (min-width: 768px) {
+    .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Sections */
+section {
+    padding: 15px;
+    border: 2px solid #049cd8; /* Mario blue */
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+/* Menu Imgs */
+.menu-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #e52521;
+}
+
+/* Whole form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, select, button {
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* The order button */
+button {
+    background-color: #049cd8; /* blue */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Effect Button */
+button:hover {
+    background-color: #e52521; /* red */
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #e52521;
+    color: white;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: underline;
+}

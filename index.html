@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Italian Family Pizza</title>
+    <link rel="stylesheet" href="styles.css">
+        <!-- Google Fonts, I think this one looks pretty cool. -->
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>Italian Family Pizza 🍕</h1>
+    <p>The best pizza place to spend time with your family!</p>
+    <p> Order today!</p>
+    <!-- Yay!-->
+</header>
+
+<main class="grid-container">
+
+    <!-- Business Info-->
+    <section>
+        <h2>Business Info</h2>
+        <p><strong>Name:</strong> Italian Family Pizza</p>
+        <p><strong>Address:</strong> 1701 Benjamin Franklin Pkwy, Philadelphia PA 19103</p>
+        <p><strong>Phone:</strong> (215) 801-5198</p>
+        <img src="Location.png" alt="Location">
+        
+    </section>
+
+    <!-- Menu -->
+    <section>
+        <h2>Pizza Menu</h2>
+
+        <div class="menu-item">
+            <img src="Cheese.png" alt="Cheese Pizza">
+            <p>Cheese Pizza (Small: $12.50/Large: $30.00)</p>
+           <!-- I couldn't find an image of a good Cheese Pizza on the Maps, please just use your mind and imagine a great cheese pizza. -->
+        </div>
+
+        <div class="menu-item">
+            <img src="Pie.png" alt="Tomato Pie Pizza">
+            <p>Tomato Pie Pizza (Small: $12.50/Large: $30.00)</p>
+            <p>Homemade red sauce, Olive Oil & Peccorrino.</p>
+        </div>
+
+        <div class="menu-item">
+            <img src="Margherita.png" alt="Margherita Pizza">
+            <p>Margherita Pizza (Small: $15.00/Large: $40.00)</p>
+            <p>Homemade red sauce, Fresh Wet Mozzarella & Basil.</p>
+        </div> 
+
+         <div class="menu-item">
+            <img src="White.png" alt="White Pizza">
+            <p>White Pizza (Small: $13.00/Large: $31.00)</p>
+            <p>Mozarrella, Ricotta & Olive Oil.</p>
+        </div>
+
+                 <div class="menu-item">
+            <img src="Meatball.png" alt="The Meatball Pizza">
+            <p>The Meatball Pizza (Small: $16.00/Large: $40.00)</p>
+        </div>
+
+                 <div class="menu-item">
+            <img src="Sicilian.png" alt="The Sicilian">
+            <p>The Sicilian ($25.)</p>
+            <p>One Size 16" thick dough, mozzarella cheese & homemade red sauce.</p>
+        </div>
+
+        <h3>Toppings (Small $2.50 each, Large $4.75 each, Sicilian $3.50 each.)</h3>
+        <p>Sweet Sausage, Pepperoni, Fresh Mushrooms, Green Bell Peppers, Onions, Roasted Red Peppers, Hot Cherry Peppers, Black Olives, Kalamata Olives, Fresh Minced Garlic, Ricotta Cheese, Anchovies, Clams, Fresh Basil, Artichoke, Extra Cheese.</p>
+    </section>
+
+    <!-- Order Form -->
+    <section>
+        <h2>Order Pizza</h2>
+        <form>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="address">Delivery Address:</label>
+            <input type="text" id="address" name="address" required>
+
+            <label for="pizza">Select Pizza:</label>
+            <select id="pizza" name="pizza">
+                <option>Cheese</option>
+                <option>Tomato Pie</option>
+                <option>White</option>
+                <option>Margherita</option>
+                <option>The Meatball</option>
+                <option>The Sicilian</option>
+            </select>
+
+            <button type="submit">Submit Order</button>
+        </form>
+        <img src="Mario.png" alt="Mario">
+        <!-- I had to.-->
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Italian Family Pizza</p>
+    <a href="https://github.com/seltonstockingersimoes" target="_blank">My GitHub</a>
+</footer>
+
+</body>
+</html>
